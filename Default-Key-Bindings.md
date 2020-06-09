@@ -1,6 +1,9 @@
 # Default Key Bindings in amp
 This will help you to refer to common navigation commands and other stuff.
+
 The default key bindings is located [here](https://github.com/jmacdonald/amp/blob/bad3d622606f0c86ecc5d99650e7eeb6cbf91f78/src/input/key_map/default.yml#L1)
+
+You can refer to the [docs section](https://amp.rs/docs/configuration/#key-bindings) for configuring or over-riding the default bindings.
 
 ```yml
 
