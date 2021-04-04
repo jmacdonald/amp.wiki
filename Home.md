@@ -14,5 +14,5 @@ Share [textmate themes, and sublime text syntaxes](https://amp.rs/docs/configura
     [[ `uname` -eq "Darwin" ]] && cd ~/Library/Application\ Support/amp/themes || cd ~/.config/amp/themes
     curl -OL https://raw.githubusercontent.com/chriskempson/base16-textmate/master/Themes/base16-eighties.tmTheme
   
-    [[ `uname` -eq "Darwin" ]] && cd ~/Library/Application\ Support/amp/syntaxes || cd ~/.config/amp/syntaxtes
+    [[ `uname` -eq "Darwin" ]] && cd ~/Library/Application\ Support/amp/syntaxes || cd ~/.config/amp/syntaxes
     curl -OL https://raw.githubusercontent.com/dncrews/GraphQL-SublimeText3/master/GraphQL.sublime-syntax
